@@ -1,4 +1,4 @@
-Steam Web API - List of all interfaces
+Steam Web API - List of all interfaces and methods
 
 ICSGOServers_730
 ----------------
