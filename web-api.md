@@ -1,8 +1,8 @@
 Steam Web API - List of all interfaces and methods
 
-ICSGOServers_730
-----------------
-  GetGameServersStatus (version: 1)
+## ICSGOServers_730
+
+##### GetGameServersStatus (version: 1)
   
 IDOTA2Fantasy_205790
 --------------------
