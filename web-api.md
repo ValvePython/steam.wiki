@@ -1,4 +1,7 @@
-Steam Web API - List of all interfaces and methods
+# Steam Web API
+
+This page might not include all available interfaces as it depends on the key.
+See https://lab.xpaw.me/steam_api_documentation.html for a more exhaustive list.
 
 ICSGOServers_730
 ----------------
