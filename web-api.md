@@ -1,14 +1,15 @@
 Steam Web API - List of all interfaces and methods
 
-## ICSGOServers_730
+ICSGOServers_730
+----------------
 
 ##### GetGameServersStatus (version: 1)
-  
+
 IDOTA2Fantasy_205790
 --------------------
-  GetFantasyPlayerStats (version: 1)
-    
-    Parameters::
+##### GetFantasyPlayerStats (version: 1)
+
+    Parameters:
 
       EndTime                   uint32   optional
         - An optional filter for maximum timestamp
@@ -22,19 +23,19 @@ IDOTA2Fantasy_205790
         - An optional filter for minimum timestamp
       matchid                   uint64   optional
         - An optional filter for a specific match
-  
-  GetPlayerOfficialInfo (version: 1)
-    
-    Parameters::
+
+##### GetPlayerOfficialInfo (version: 1)
+
+    Parameters:
 
       accountid                 uint32   required
         - The account ID to look up
-  
+
 IDOTA2Fantasy_570
 -----------------
-  GetFantasyPlayerStats (version: 1)
-    
-    Parameters::
+##### GetFantasyPlayerStats (version: 1)
+
+    Parameters:
 
       EndTime                   uint32   optional
         - An optional filter for maximum timestamp
@@ -48,45 +49,45 @@ IDOTA2Fantasy_570
         - An optional filter for minimum timestamp
       matchid                   uint64   optional
         - An optional filter for a specific match
-  
-  GetPlayerOfficialInfo (version: 1)
-    
-    Parameters::
+
+##### GetPlayerOfficialInfo (version: 1)
+
+    Parameters:
 
       accountid                 uint32   required
         - The account ID to look up
-  
+
 IDOTA2MatchStats_570
 --------------------
-  GetRealtimeStats (version: 1)
-    
-    Parameters::
+##### GetRealtimeStats (version: 1)
+
+    Parameters:
 
       server_steam_id           uint64   required
-  
+
 IDOTA2Match_205790
 ------------------
-  GetLeagueListing (version: 1)
-  
-  GetLiveLeagueGames (version: 1)
-    
-    Parameters::
+##### GetLeagueListing (version: 1)
+
+##### GetLiveLeagueGames (version: 1)
+
+    Parameters:
 
       league_id                 uint32   optional
         - Only show matches of the specified league id
       match_id                  uint64   optional
         - Only show matches of the specified match id
-  
-  GetMatchDetails (version: 1)
-    
-    Parameters::
+
+##### GetMatchDetails (version: 1)
+
+    Parameters:
 
       match_id                  uint64   required
         - Match id
-  
-  GetMatchHistory (version: 1)
-    
-    Parameters::
+
+##### GetMatchHistory (version: 1)
+
+    Parameters:
 
       account_id                string   optional
         - An account ID to get matches from. This will fail if the user has their match history hidden
@@ -106,63 +107,63 @@ IDOTA2Match_205790
         - The minimum match ID to start from
       tournament_games_only     string   optional
         - Whether or not tournament games should only be returned
-  
-  GetMatchHistoryBySequenceNum (version: 1)
-    
-    Parameters::
+
+##### GetMatchHistoryBySequenceNum (version: 1)
+
+    Parameters:
 
       matches_requested         uint32   optional
       start_at_match_seq_num    uint64   optional
-  
-  GetScheduledLeagueGames (version: 1)
-    
-    Parameters::
+
+##### GetScheduledLeagueGames (version: 1)
+
+    Parameters:
 
       date_max                  uint32   optional
         - The ending time stamp. If this is more than 7 days past the starting time stamp, it will be clamped to 7 days.
       date_min                  uint32   optional
         - The starting time stamp to collect scheduled games from. If ignored, it will use the current time
-  
-  GetTeamInfoByTeamID (version: 1)
-    
-    Parameters::
+
+##### GetTeamInfoByTeamID (version: 1)
+
+    Parameters:
 
       start_at_team_id          uint64   optional
       teams_requested           uint32   optional
-  
-  GetTournamentPlayerStats (version: 1)
-    
-    Parameters::
+
+##### GetTournamentPlayerStats (version: 1)
+
+    Parameters:
 
       account_id                string   required
       hero_id                   string   optional
       league_id                 string   optional
       match_id                  uint64   optional
       time_frame                string   optional
-  
+
 IDOTA2Match_570
 ---------------
-  GetLeagueListing (version: 1)
-  
-  GetLiveLeagueGames (version: 1)
-    
-    Parameters::
+##### GetLeagueListing (version: 1)
+
+##### GetLiveLeagueGames (version: 1)
+
+    Parameters:
 
       league_id                 uint32   optional
         - Only show matches of the specified league id
       match_id                  uint64   optional
         - Only show matches of the specified match id
-  
-  GetMatchDetails (version: 1)
-    
-    Parameters::
+
+##### GetMatchDetails (version: 1)
+
+    Parameters:
 
       match_id                  uint64   required
         - Match id
-  
-  GetMatchHistory (version: 1)
-    
-    Parameters::
+
+##### GetMatchHistory (version: 1)
+
+    Parameters:
 
       account_id                string   optional
         - An account ID to get matches from. This will fail if the user has their match history hidden
@@ -182,65 +183,65 @@ IDOTA2Match_570
         - The minimum match ID to start from
       tournament_games_only     string   optional
         - Whether or not tournament games should only be returned
-  
-  GetMatchHistoryBySequenceNum (version: 1)
-    
-    Parameters::
+
+##### GetMatchHistoryBySequenceNum (version: 1)
+
+    Parameters:
 
       matches_requested         uint32   optional
       start_at_match_seq_num    uint64   optional
-  
-  GetScheduledLeagueGames (version: 1)
-    
-    Parameters::
+
+##### GetScheduledLeagueGames (version: 1)
+
+    Parameters:
 
       date_max                  uint32   optional
         - The ending time stamp. If this is more than 7 days past the starting time stamp, it will be clamped to 7 days.
       date_min                  uint32   optional
         - The starting time stamp to collect scheduled games from. If ignored, it will use the current time
-  
-  GetTeamInfoByTeamID (version: 1)
-    
-    Parameters::
+
+##### GetTeamInfoByTeamID (version: 1)
+
+    Parameters:
 
       start_at_team_id          uint64   optional
       teams_requested           uint32   optional
-  
-  GetTournamentPlayerStats (version: 1)
-    
-    Parameters::
+
+##### GetTournamentPlayerStats (version: 1)
+
+    Parameters:
 
       account_id                string   required
       hero_id                   string   optional
       league_id                 string   optional
       match_id                  uint64   optional
       time_frame                string   optional
-  
+
 IDOTA2Ticket_570
 ----------------
-  SetSteamAccountPurchased (version: 1)
-    
-    Parameters::
+##### SetSteamAccountPurchased (version: 1)
+
+    Parameters:
 
       eventid                   uint32   required
         - Event ID
       steamid                   uint64   required
         - The 64-bit Steam ID
-  
-  SteamAccountValidForEvent (version: 1)
-    
-    Parameters::
+
+##### SteamAccountValidForEvent (version: 1)
+
+    Parameters:
 
       eventid                   uint32   required
         - Event ID
       steamid                   uint64   required
         - The 64-bit Steam ID
-  
+
 IEconDOTA2_205790
 -----------------
-  GetEventStatsForAccount (version: 1)
-    
-    Parameters::
+##### GetEventStatsForAccount (version: 1)
+
+    Parameters:
 
       accountid                 uint32   required
         - The account ID to look up.
@@ -248,58 +249,58 @@ IEconDOTA2_205790
         - The League ID of the compendium you're looking for.
       language                  string   optional
         - The language to provide hero names in.
-  
-  GetGameItems (version: 1)
-    
-    Parameters::
+
+##### GetGameItems (version: 1)
+
+    Parameters:
 
       language                  string   optional
         - The language to provide item names in.
-  
-  GetHeroes (version: 1)
-    
-    Parameters::
+
+##### GetHeroes (version: 1)
+
+    Parameters:
 
       itemizedonly              bool     optional
         - Return a list of itemized heroes only.
       language                  string   optional
         - The language to provide hero names in.
-  
-  GetItemIconPath (version: 1)
-    
-    Parameters::
+
+##### GetItemIconPath (version: 1)
+
+    Parameters:
 
       iconname                  string   required
         - The item icon name to get the CDN path of
-  
-  GetRarities (version: 1)
-    
-    Parameters::
+
+##### GetRarities (version: 1)
+
+    Parameters:
 
       language                  string   optional
         - The language to provide rarity names in.
-  
-  GetTournamentPrizePool (version: 1)
-    
-    Parameters::
+
+##### GetTournamentPrizePool (version: 1)
+
+    Parameters:
 
       leagueid                  uint32   optional
         - The ID of the league to get the prize pool of
-  
+
 IEconDOTA2_570
 --------------
-  GetEmoticonAccessForUser (version: 1)
-    
-    Parameters::
+##### GetEmoticonAccessForUser (version: 1)
+
+    Parameters:
 
       steamid                   uint64   required
         - Steam ID of user.
-  
-  GetEmoticons (version: 1)
-  
-  GetEventStatsForAccount (version: 1)
-    
-    Parameters::
+
+##### GetEmoticons (version: 1)
+
+##### GetEventStatsForAccount (version: 1)
+
+    Parameters:
 
       accountid                 uint32   required
         - The account ID to look up.
@@ -307,272 +308,272 @@ IEconDOTA2_570
         - The League ID of the compendium you're looking for.
       language                  string   optional
         - The language to provide hero names in.
-  
-  GetGameItems (version: 1)
-    
-    Parameters::
+
+##### GetGameItems (version: 1)
+
+    Parameters:
 
       language                  string   optional
         - The language to provide item names in.
-  
-  GetHeroes (version: 1)
-    
-    Parameters::
+
+##### GetHeroes (version: 1)
+
+    Parameters:
 
       itemizedonly              bool     optional
         - Return a list of itemized heroes only.
       language                  string   optional
         - The language to provide hero names in.
-  
-  GetItemIconPath (version: 1)
-    
-    Parameters::
+
+##### GetItemIconPath (version: 1)
+
+    Parameters:
 
       iconname                  string   required
         - The item icon name to get the CDN path of
-  
-  GetRarities (version: 1)
-    
-    Parameters::
+
+##### GetRarities (version: 1)
+
+    Parameters:
 
       language                  string   optional
         - The language to provide rarity names in.
-  
-  GetTournamentPrizePool (version: 1)
-    
-    Parameters::
+
+##### GetTournamentPrizePool (version: 1)
+
+    Parameters:
 
       leagueid                  uint32   optional
         - The ID of the league to get the prize pool of
-  
+
 IEconItems_205790
 -----------------
-  GetPlayerItems (version: 1)
-    
-    Parameters::
+##### GetPlayerItems (version: 1)
+
+    Parameters:
 
       steamid                   uint64   required
         - The Steam ID to fetch items for
-  
-  GetSchema (version: 1)
-    
-    Parameters::
+
+##### GetSchema (version: 1)
+
+    Parameters:
 
       language                  string   optional
         - The language to return the names in. Defaults to returning string keys.
-  
-  GetSchemaURL (version: 1)
-  
-  GetStoreMetaData (version: 1)
-    
-    Parameters::
+
+##### GetSchemaURL (version: 1)
+
+##### GetStoreMetaData (version: 1)
+
+    Parameters:
 
       language                  string   optional
         - The language to results in.
-  
+
 IEconItems_218620
 -----------------
-  GetPlayerItems (version: 1)
-    
-    Parameters::
+##### GetPlayerItems (version: 1)
+
+    Parameters:
 
       steamid                   uint64   required
         - The Steam ID to fetch items for
-  
+
 IEconItems_221540
 -----------------
-  GetPlayerItems (version: 1)
-    
-    Parameters::
+##### GetPlayerItems (version: 1)
+
+    Parameters:
 
       steamid                   uint64   required
         - The Steam ID to fetch items for
-  
+
 IEconItems_238460
 -----------------
-  GetPlayerItems (version: 1)
-    
-    Parameters::
+##### GetPlayerItems (version: 1)
+
+    Parameters:
 
       steamid                   uint64   required
         - The Steam ID to fetch items for
-  
+
 IEconItems_440
 --------------
-  GetPlayerItems (version: 1)
-    
-    Parameters::
+##### GetPlayerItems (version: 1)
+
+    Parameters:
 
       steamid                   uint64   required
         - The Steam ID to fetch items for
-  
-  GetSchema (version: 1)
-    
-    Parameters::
+
+##### GetSchema (version: 1)
+
+    Parameters:
 
       language                  string   optional
         - The language to return the names in. Defaults to returning string keys.
-  
-  GetSchemaURL (version: 1)
-  
-  GetStoreMetaData (version: 1)
-    
-    Parameters::
+
+##### GetSchemaURL (version: 1)
+
+##### GetStoreMetaData (version: 1)
+
+    Parameters:
 
       language                  string   optional
         - The language to results in.
-  
-  GetStoreStatus (version: 1)
-  
+
+##### GetStoreStatus (version: 1)
+
 IEconItems_570
 --------------
-  GetPlayerItems (version: 1)
-    
-    Parameters::
+##### GetPlayerItems (version: 1)
+
+    Parameters:
 
       steamid                   uint64   required
         - The Steam ID to fetch items for
-  
-  GetSchema (version: 1)
-    
-    Parameters::
+
+##### GetSchema (version: 1)
+
+    Parameters:
 
       language                  string   optional
         - The language to return the names in. Defaults to returning string keys.
-  
-  GetSchemaURL (version: 1)
-  
-  GetStoreMetaData (version: 1)
-    
-    Parameters::
+
+##### GetSchemaURL (version: 1)
+
+##### GetStoreMetaData (version: 1)
+
+    Parameters:
 
       language                  string   optional
         - The language to results in.
-  
+
 IEconItems_620
 --------------
-  GetPlayerItems (version: 1)
-    
-    Parameters::
+##### GetPlayerItems (version: 1)
+
+    Parameters:
 
       steamid                   uint64   required
         - The Steam ID to fetch items for
-  
-  GetSchema (version: 1)
-    
-    Parameters::
+
+##### GetSchema (version: 1)
+
+    Parameters:
 
       language                  string   optional
         - The language to return the names in. Defaults to returning string keys.
-  
+
 IEconItems_730
 --------------
-  GetPlayerItems (version: 1)
-    
-    Parameters::
+##### GetPlayerItems (version: 1)
+
+    Parameters:
 
       steamid                   uint64   required
         - The Steam ID to fetch items for
-  
-  GetSchema (version: 2)
-    
-    Parameters::
+
+##### GetSchema (version: 2)
+
+    Parameters:
 
       language                  string   optional
         - The language to return the names in. Defaults to returning string keys.
-  
-  GetSchemaURL (version: 2)
-  
-  GetStoreMetaData (version: 1)
-    
-    Parameters::
+
+##### GetSchemaURL (version: 2)
+
+##### GetStoreMetaData (version: 1)
+
+    Parameters:
 
       language                  string   optional
         - The language to results in.
-  
+
 IEconItems_841
 --------------
-  GetPlayerItems (version: 1)
-    
-    Parameters::
+##### GetPlayerItems (version: 1)
+
+    Parameters:
 
       steamid                   uint64   required
         - The Steam ID to fetch items for
-  
-  GetSchema (version: 1)
-    
-    Parameters::
+
+##### GetSchema (version: 1)
+
+    Parameters:
 
       language                  string   optional
         - The language to return the names in. Defaults to returning string keys.
-  
+
 IGCVersion_205790
 -----------------
-  GetClientVersion (version: 1)
-  
-  GetServerVersion (version: 1)
-  
+##### GetClientVersion (version: 1)
+
+##### GetServerVersion (version: 1)
+
 IGCVersion_440
 --------------
-  GetClientVersion (version: 1)
-  
-  GetServerVersion (version: 1)
-  
+##### GetClientVersion (version: 1)
+
+##### GetServerVersion (version: 1)
+
 IGCVersion_570
 --------------
-  GetClientVersion (version: 1)
-  
-  GetServerVersion (version: 1)
-  
+##### GetClientVersion (version: 1)
+
+##### GetServerVersion (version: 1)
+
 IGCVersion_730
 --------------
-  GetServerVersion (version: 1)
-  
+##### GetServerVersion (version: 1)
+
 IPortal2Leaderboards_620
 ------------------------
-  GetBucketizedData (version: 1)
-    
-    Parameters::
+##### GetBucketizedData (version: 1)
+
+    Parameters:
 
       leaderboardName           string   required
         - The leaderboard name to fetch data for.
-  
+
 IPortal2Leaderboards_841
 ------------------------
-  GetBucketizedData (version: 1)
-    
-    Parameters::
+##### GetBucketizedData (version: 1)
+
+    Parameters:
 
       leaderboardName           string   required
         - The leaderboard name to fetch data for.
-  
+
 ISteamApps
 ----------
-  GetAppList (version: 1)
-  
-  GetAppList (version: 2)
-  
-  GetServersAtAddress (version: 1)
-    
-    Parameters::
+##### GetAppList (version: 1)
+
+##### GetAppList (version: 2)
+
+##### GetServersAtAddress (version: 1)
+
+    Parameters:
 
       addr                      string   required
         - IP or IP:queryport to list
-  
-  UpToDateCheck (version: 1)
-    
-    Parameters::
+
+##### UpToDateCheck (version: 1)
+
+    Parameters:
 
       appid                     uint32   required
         - AppID of game
       version                   uint32   required
         - The installed version of the game
-  
+
 ISteamCDN
 ---------
-  SetClientFilters (version: 1)
-    
-    Parameters::
+##### SetClientFilters (version: 1)
+
+    Parameters:
 
       allowedasns               string   optional
         - comma-separated list of allowed client network AS numbers - blank for not used
@@ -584,23 +585,23 @@ ISteamCDN
         - Steam name of CDN property
       key                       string   required
         - access key
-  
+
 ISteamDirectory
 ---------------
-  GetCMList (version: 1)
-    
-    Parameters::
+##### GetCMList (version: 1)
+
+    Parameters:
 
       cellid                    uint32   required
         - Client's Steam cell ID
       maxcount                  uint32   optional
         - Max number of servers to return
-  
+
 ISteamEconomy
 -------------
-  GetAssetClassInfo (version: 1)
-    
-    Parameters::
+##### GetAssetClassInfo (version: 1)
+
+    Parameters:
 
       appid                     uint32   required
         - Must be a steam economy app.
@@ -612,10 +613,10 @@ ISteamEconomy
         - Instance ID of the nth class.
       language                  string   optional
         - The user's local language
-  
-  GetAssetPrices (version: 1)
-    
-    Parameters::
+
+##### GetAssetPrices (version: 1)
+
+    Parameters:
 
       appid                     uint32   required
         - Must be a steam economy app.
@@ -623,18 +624,18 @@ ISteamEconomy
         - The currency to filter for
       language                  string   optional
         - The user's local language
-  
+
 ISteamEnvoy
 -----------
-  PaymentOutNotification (version: 1)
-  
-  PaymentOutReversalNotification (version: 1)
-  
+##### PaymentOutNotification (version: 1)
+
+##### PaymentOutReversalNotification (version: 1)
+
 ISteamNews
 ----------
-  GetNewsForApp (version: 1)
-    
-    Parameters::
+##### GetNewsForApp (version: 1)
+
+    Parameters:
 
       appid                     uint32   required
         - AppID to retrieve news for
@@ -644,10 +645,10 @@ ISteamNews
         - Retrieve posts earlier than this date (unix epoch timestamp)
       maxlength                 uint32   optional
         - Maximum length for the content to return, if this is 0 the full content is returned, if it's less then a blurb is generated to fit.
-  
-  GetNewsForApp (version: 2)
-    
-    Parameters::
+
+##### GetNewsForApp (version: 2)
+
+    Parameters:
 
       appid                     uint32   required
         - AppID to retrieve news for
@@ -659,34 +660,34 @@ ISteamNews
         - Comma-seperated list of feed names to return news for
       maxlength                 uint32   optional
         - Maximum length for the content to return, if this is 0 the full content is returned, if it's less then a blurb is generated to fit.
-  
+
 ISteamPayPalPaymentsHub
 -----------------------
-  PayPalPaymentsHubPaymentNotification (version: 1)
-  
+##### PayPalPaymentsHubPaymentNotification (version: 1)
+
 ISteamRemoteStorage
 -------------------
-  GetCollectionDetails (version: 1)
-    
-    Parameters::
+##### GetCollectionDetails (version: 1)
+
+    Parameters:
 
       collectioncount           uint32   required
         - Number of collections being requested
       publishedfileids          uint64[] required
         - collection ids to get the details for
-  
-  GetPublishedFileDetails (version: 1)
-    
-    Parameters::
+
+##### GetPublishedFileDetails (version: 1)
+
+    Parameters:
 
       itemcount                 uint32   required
         - Number of items being requested
       publishedfileids          uint64[] required
         - published file id to look up
-  
-  GetUGCFileDetails (version: 1)
-    
-    Parameters::
+
+##### GetUGCFileDetails (version: 1)
+
+    Parameters:
 
       appid                     uint32   required
         - appID of product
@@ -694,12 +695,12 @@ ISteamRemoteStorage
         - If specified, only returns details if the file is owned by the SteamID specified
       ugcid                     uint64   required
         - ID of UGC file to get info for
-  
+
 ISteamUser
 ----------
-  GetFriendList (version: 1)
-    
-    Parameters::
+##### GetFriendList (version: 1)
+
+    Parameters:
 
       key                       string   required
         - access key
@@ -707,46 +708,46 @@ ISteamUser
         - relationship type (ex: friend)
       steamid                   uint64   required
         - SteamID of user
-  
-  GetPlayerBans (version: 1)
-    
-    Parameters::
+
+##### GetPlayerBans (version: 1)
+
+    Parameters:
 
       key                       string   required
         - access key
       steamids                  string   required
         - Comma-delimited list of SteamIDs
-  
-  GetPlayerSummaries (version: 1)
-    
-    Parameters::
+
+##### GetPlayerSummaries (version: 1)
+
+    Parameters:
 
       key                       string   required
         - access key
       steamids                  string   required
         - Comma-delimited list of SteamIDs
-  
-  GetPlayerSummaries (version: 2)
-    
-    Parameters::
+
+##### GetPlayerSummaries (version: 2)
+
+    Parameters:
 
       key                       string   required
         - access key
       steamids                  string   required
         - Comma-delimited list of SteamIDs (max: 100)
-  
-  GetUserGroupList (version: 1)
-    
-    Parameters::
+
+##### GetUserGroupList (version: 1)
+
+    Parameters:
 
       key                       string   required
         - access key
       steamid                   uint64   required
         - SteamID of user
-  
-  ResolveVanityURL (version: 1)
-    
-    Parameters::
+
+##### ResolveVanityURL (version: 1)
+
+    Parameters:
 
       key                       string   required
         - access key
@@ -754,12 +755,12 @@ ISteamUser
         - The type of vanity URL. 1 (default): Individual profile, 2: Group, 3: Official game group
       vanityurl                 string   required
         - The vanity URL to get a SteamID for
-  
+
 ISteamUserAuth
 --------------
-  AuthenticateUser (version: 1)
-    
-    Parameters::
+##### AuthenticateUser (version: 1)
+
+    Parameters:
 
       encrypted_loginkey        rawbinary required
         - Should be the users hashed loginkey, AES encrypted with the sessionkey.
@@ -767,10 +768,10 @@ ISteamUserAuth
         - Should be a 32 byte random blob of data, which is then encrypted with RSA using the Steam system's public key.  Randomness is important here for security.
       steamid                   uint64   required
         - Should be the users steamid, unencrypted.
-  
-  AuthenticateUserTicket (version: 1)
-    
-    Parameters::
+
+##### AuthenticateUserTicket (version: 1)
+
+    Parameters:
 
       appid                     uint32   required
         - appid of game
@@ -778,35 +779,35 @@ ISteamUserAuth
         - access key
       ticket                    string   required
         - Ticket from GetAuthSessionTicket.
-  
+
 ISteamUserOAuth
 ---------------
-  GetTokenDetails (version: 1)
-    
-    Parameters::
+##### GetTokenDetails (version: 1)
+
+    Parameters:
 
       access_token              string   required
         - OAuth2 token for which to return details
-  
+
 ISteamUserStats
 ---------------
-  GetGlobalAchievementPercentagesForApp (version: 1)
-    
-    Parameters::
+##### GetGlobalAchievementPercentagesForApp (version: 1)
+
+    Parameters:
 
       gameid                    uint64   required
         - GameID to retrieve the achievement percentages for
-  
-  GetGlobalAchievementPercentagesForApp (version: 2)
-    
-    Parameters::
+
+##### GetGlobalAchievementPercentagesForApp (version: 2)
+
+    Parameters:
 
       gameid                    uint64   required
         - GameID to retrieve the achievement percentages for
-  
-  GetGlobalStatsForGame (version: 1)
-    
-    Parameters::
+
+##### GetGlobalStatsForGame (version: 1)
+
+    Parameters:
 
       appid                     uint32   required
         - AppID that we're getting global stats for
@@ -818,17 +819,17 @@ ISteamUserStats
         - Names of stat to get data for
       startdate                 uint32   optional
         - Start date for daily totals (unix epoch timestamp)
-  
-  GetNumberOfCurrentPlayers (version: 1)
-    
-    Parameters::
+
+##### GetNumberOfCurrentPlayers (version: 1)
+
+    Parameters:
 
       appid                     uint32   required
         - AppID that we're getting user count for
-  
-  GetPlayerAchievements (version: 1)
-    
-    Parameters::
+
+##### GetPlayerAchievements (version: 1)
+
+    Parameters:
 
       appid                     uint32   required
         - AppID to get achievements for
@@ -838,10 +839,10 @@ ISteamUserStats
         - Language to return strings for
       steamid                   uint64   required
         - SteamID of user
-  
-  GetSchemaForGame (version: 1)
-    
-    Parameters::
+
+##### GetSchemaForGame (version: 1)
+
+    Parameters:
 
       appid                     uint32   required
         - appid of game
@@ -849,10 +850,10 @@ ISteamUserStats
         - access key
       l                         string   optional
         - localized langauge to return (english, french, etc.)
-  
-  GetSchemaForGame (version: 2)
-    
-    Parameters::
+
+##### GetSchemaForGame (version: 2)
+
+    Parameters:
 
       appid                     uint32   required
         - appid of game
@@ -860,10 +861,10 @@ ISteamUserStats
         - access key
       l                         string   optional
         - localized language to return (english, french, etc.)
-  
-  GetUserStatsForGame (version: 1)
-    
-    Parameters::
+
+##### GetUserStatsForGame (version: 1)
+
+    Parameters:
 
       appid                     uint32   required
         - appid of game
@@ -871,10 +872,10 @@ ISteamUserStats
         - access key
       steamid                   uint64   required
         - SteamID of user
-  
-  GetUserStatsForGame (version: 2)
-    
-    Parameters::
+
+##### GetUserStatsForGame (version: 2)
+
+    Parameters:
 
       appid                     uint32   required
         - appid of game
@@ -882,23 +883,23 @@ ISteamUserStats
         - access key
       steamid                   uint64   required
         - SteamID of user
-  
+
 ISteamWebAPIUtil
 ----------------
-  GetServerInfo (version: 1)
-  
-  GetSupportedAPIList (version: 1)
-    
-    Parameters::
+##### GetServerInfo (version: 1)
+
+##### GetSupportedAPIList (version: 1)
+
+    Parameters:
 
       key                       string   optional
         - access key
-  
+
 ISteamWebUserPresenceOAuth
 --------------------------
-  PollStatus (version: 1)
-    
-    Parameters::
+##### PollStatus (version: 1)
+
+    Parameters:
 
       message                   uint32   required
         - Message that was last known to the user
@@ -914,147 +915,147 @@ ISteamWebUserPresenceOAuth
         - UMQ Session ID
       use_accountids            uint32   optional
         - Boolean, 0 (default): return steamid_from in output, 1: return accountid_from
-  
+
 ITFItems_440
 ------------
-  GetGoldenWrenches (version: 2)
-  
+##### GetGoldenWrenches (version: 2)
+
 ITFPromos_205790
 ----------------
-  GetItemID (version: 1)
-    
-    Parameters::
+##### GetItemID (version: 1)
+
+    Parameters:
 
       promoid                   uint32   required
         - The promo ID to grant an item for
       steamid                   uint64   required
         - The Steam ID to fetch items for
-  
-  GrantItem (version: 1)
-    
-    Parameters::
+
+##### GrantItem (version: 1)
+
+    Parameters:
 
       promoid                   uint32   required
         - The promo ID to grant an item for
       steamid                   uint64   required
         - The Steam ID to fetch items for
-  
+
 ITFPromos_440
 -------------
-  GetItemID (version: 1)
-    
-    Parameters::
+##### GetItemID (version: 1)
+
+    Parameters:
 
       promoid                   uint32   required
         - The promo ID to grant an item for
       steamid                   uint64   required
         - The Steam ID to fetch items for
-  
-  GrantItem (version: 1)
-    
-    Parameters::
+
+##### GrantItem (version: 1)
+
+    Parameters:
 
       promoid                   uint32   required
         - The promo ID to grant an item for
       steamid                   uint64   required
         - The Steam ID to fetch items for
-  
+
 ITFPromos_570
 -------------
-  GetItemID (version: 1)
-    
-    Parameters::
+##### GetItemID (version: 1)
+
+    Parameters:
 
       promoid                   uint32   required
         - The promo ID to grant an item for
       steamid                   uint64   required
         - The Steam ID to fetch items for
-  
-  GrantItem (version: 1)
-    
-    Parameters::
+
+##### GrantItem (version: 1)
+
+    Parameters:
 
       promoid                   uint32   required
         - The promo ID to grant an item for
       steamid                   uint64   required
         - The Steam ID to fetch items for
-  
+
 ITFPromos_620
 -------------
-  GetItemID (version: 1)
-    
-    Parameters::
+##### GetItemID (version: 1)
+
+    Parameters:
 
       PromoID                   uint32   required
         - The promo ID to grant an item for
       steamid                   uint64   required
         - The Steam ID to fetch items for
-  
-  GrantItem (version: 1)
-    
-    Parameters::
+
+##### GrantItem (version: 1)
+
+    Parameters:
 
       PromoID                   uint32   required
         - The promo ID to grant an item for
       steamid                   uint64   required
         - The Steam ID to fetch items for
-  
+
 ITFPromos_730
 -------------
-  GetItemID (version: 1)
-    
-    Parameters::
+##### GetItemID (version: 1)
+
+    Parameters:
 
       PromoID                   uint32   required
         - The promo ID to grant an item for
       steamid                   uint64   required
         - The Steam ID to fetch items for
-  
-  GrantItem (version: 1)
-    
-    Parameters::
+
+##### GrantItem (version: 1)
+
+    Parameters:
 
       PromoID                   uint32   required
         - The promo ID to grant an item for
       steamid                   uint64   required
         - The Steam ID to fetch items for
-  
+
 ITFPromos_841
 -------------
-  GetItemID (version: 1)
-    
-    Parameters::
+##### GetItemID (version: 1)
+
+    Parameters:
 
       PromoID                   uint32   required
         - The promo ID to grant an item for
       steamid                   uint64   required
         - The Steam ID to fetch items for
-  
-  GrantItem (version: 1)
-    
-    Parameters::
+
+##### GrantItem (version: 1)
+
+    Parameters:
 
       PromoID                   uint32   required
         - The promo ID to grant an item for
       steamid                   uint64   required
         - The Steam ID to fetch items for
-  
+
 IGameServersService
 -------------------
-  GetAccountList (version: 1)
-  
+##### GetAccountList (version: 1)
+
     Gets a list of game server accounts with their logon tokens
-    
-    Parameters::
+
+    Parameters:
 
       key                       string   required
         - Access key
-  
-  CreateAccount (version: 1)
-  
+
+##### CreateAccount (version: 1)
+
     Creates a persistent game server account
-    
-    Parameters::
+
+    Parameters:
 
       appid                     uint32   required
         - The app to use the account for
@@ -1062,12 +1063,12 @@ IGameServersService
         - Access key
       memo                      string   required
         - The memo to set on the new account
-  
-  SetMemo (version: 1)
-  
+
+##### SetMemo (version: 1)
+
     This method changes the memo associated with the game server account. Memos do not affect the account in any way. The memo shows up in the GetAccountList response and serves only as a reminder of what the account is used for.
-    
-    Parameters::
+
+    Parameters:
 
       key                       string   required
         - Access key
@@ -1075,56 +1076,56 @@ IGameServersService
         - The memo to set on the new account
       steamid                   uint64   required
         - The SteamID of the game server to set the memo on
-  
-  ResetLoginToken (version: 1)
-  
+
+##### ResetLoginToken (version: 1)
+
     Generates a new login token for the specified game server
-    
-    Parameters::
+
+    Parameters:
 
       key                       string   required
         - Access key
       steamid                   uint64   required
         - The SteamID of the game server to reset the login token of
-  
-  GetAccountPublicInfo (version: 1)
-  
+
+##### GetAccountPublicInfo (version: 1)
+
     Gets public information about a given game server account
-    
-    Parameters::
+
+    Parameters:
 
       key                       string   required
         - Access key
       steamid                   uint64   required
         - The SteamID of the game server to get info on
-  
-  GetServerSteamIDsByIP (version: 1)
-  
+
+##### GetServerSteamIDsByIP (version: 1)
+
     Gets a list of server SteamIDs given a list of IPs
-    
-    Parameters::
+
+    Parameters:
 
       key                       string   required
         - Access key
       server_ips                string   required
-  
-  GetServerIPsBySteamID (version: 1)
-  
+
+##### GetServerIPsBySteamID (version: 1)
+
     Gets a list of server IP addresses given a list of SteamIDs
-    
-    Parameters::
+
+    Parameters:
 
       key                       string   required
         - Access key
       server_steamids           uint64   required
-  
+
 IPublishedFileService
 ---------------------
-  QueryFiles (version: 1)
-  
+##### QueryFiles (version: 1)
+
     Performs a search query for published files
-    
-    Parameters::
+
+    Parameters:
 
       appid                     uint32   required
         - App that consumes the files
@@ -1180,24 +1181,24 @@ IPublishedFileService
         - Text to match in the item's title or description
       totalonly                 bool     required
         - (Optional) If true, only return the total number of files that satisfy this query.
-  
+
 IPlayerService
 --------------
-  RecordOfflinePlaytime (version: 1)
-  
+##### RecordOfflinePlaytime (version: 1)
+
     Tracks playtime for a user when they are offline
-    
-    Parameters::
+
+    Parameters:
 
       play_sessions             {message} required
       steamid                   uint64   required
       ticket                    string   required
-  
-  GetRecentlyPlayedGames (version: 1)
-  
+
+##### GetRecentlyPlayedGames (version: 1)
+
     Gets information about a player's recently played games
-    
-    Parameters::
+
+    Parameters:
 
       count                     uint32   required
         - The number of games to return (0/unset: all)
@@ -1205,12 +1206,12 @@ IPlayerService
         - Access key
       steamid                   uint64   required
         - The player we're asking about
-  
-  GetOwnedGames (version: 1)
-  
+
+##### GetOwnedGames (version: 1)
+
     Return a list of games owned by the player
-    
-    Parameters::
+
+    Parameters:
 
       appids_filter             uint32   required
         - if set, restricts result set to the passed in apps
@@ -1222,34 +1223,34 @@ IPlayerService
         - Access key
       steamid                   uint64   required
         - The player we're asking about
-  
-  GetSteamLevel (version: 1)
-  
+
+##### GetSteamLevel (version: 1)
+
     Returns the Steam Level of a user
-    
-    Parameters::
+
+    Parameters:
 
       key                       string   required
         - Access key
       steamid                   uint64   required
         - The player we're asking about
-  
-  GetBadges (version: 1)
-  
+
+##### GetBadges (version: 1)
+
     Gets badges that are owned by a specific user
-    
-    Parameters::
+
+    Parameters:
 
       key                       string   required
         - Access key
       steamid                   uint64   required
         - The player we're asking about
-  
-  GetCommunityBadgeProgress (version: 1)
-  
+
+##### GetCommunityBadgeProgress (version: 1)
+
     Gets all the quests needed to get the specified badge, and which are completed
-    
-    Parameters::
+
+    Parameters:
 
       badgeid                   int32    required
         - The badge we're asking about
@@ -1257,12 +1258,12 @@ IPlayerService
         - Access key
       steamid                   uint64   required
         - The player we're asking about
-  
-  IsPlayingSharedGame (version: 1)
-  
+
+##### IsPlayingSharedGame (version: 1)
+
     Returns valid lender SteamID if game currently played is borrowed
-    
-    Parameters::
+
+    Parameters:
 
       appid_playing             uint32   required
         - The game player is currently playing
@@ -1270,14 +1271,14 @@ IPlayerService
         - Access key
       steamid                   uint64   required
         - The player we're asking about
-  
+
 IEconService
 ------------
-  GetTradeOffers (version: 1)
-  
+##### GetTradeOffers (version: 1)
+
     Get a list of sent or received trade offers
-    
-    Parameters::
+
+    Parameters:
 
       active_only               bool     required
         - Indicates we should only return offers which are still active, or offers that have changed in state since the time_historical_cutoff
@@ -1295,56 +1296,56 @@ IEconService
         - The language to use when loading item display data.
       time_historical_cutoff    uint32   required
         - When active_only is set, offers updated since this time will also be returned
-  
-  GetTradeOffer (version: 1)
-  
+
+##### GetTradeOffer (version: 1)
+
     Gets a specific trade offer
-    
-    Parameters::
+
+    Parameters:
 
       key                       string   required
         - Access key
       language                  string   required
       tradeofferid              uint64   required
-  
-  GetTradeOffersSummary (version: 1)
-  
+
+##### GetTradeOffersSummary (version: 1)
+
     Get counts of pending and new trade offers
-    
-    Parameters::
+
+    Parameters:
 
       key                       string   required
         - Access key
       time_last_visit           uint32   required
         - The time the user last visited.  If not passed, will use the time the user last visited the trade offer page.
-  
-  DeclineTradeOffer (version: 1)
-  
+
+##### DeclineTradeOffer (version: 1)
+
     Decline a trade offer someone sent to us
-    
-    Parameters::
+
+    Parameters:
 
       key                       string   required
         - Access key
       tradeofferid              uint64   required
-  
-  CancelTradeOffer (version: 1)
-  
+
+##### CancelTradeOffer (version: 1)
+
     Cancel a trade offer we sent
-    
-    Parameters::
+
+    Parameters:
 
       key                       string   required
         - Access key
       tradeofferid              uint64   required
-  
+
 ICheatReportingService
 ----------------------
-  ReportCheatData (version: 1)
-  
+##### ReportCheatData (version: 1)
+
     Reports cheat data. Only use on test account that is running the game but not in a multiplayer session.
-    
-    Parameters::
+
+    Parameters:
 
       appid                     uint32   required
         - The appid.
@@ -1368,24 +1369,24 @@ ICheatReportingService
         - local system time when cheat process stopped. ( 0 if still running )
       webcheaturl               string   required
         - web url where the cheat was found and downloaded.
-  
+
 IAccountRecoveryService
 -----------------------
-  ReportAccountRecoveryData (version: 1)
-  
+##### ReportAccountRecoveryData (version: 1)
+
     Send account recovery data
-    
-    Parameters::
+
+    Parameters:
 
       install_config            string   required
       loginuser_list            string   required
       machineid                 string   required
       shasentryfile             string   required
-  
-  RetrieveAccountRecoveryData (version: 1)
-  
+
+##### RetrieveAccountRecoveryData (version: 1)
+
     Send account recovery data
-    
-    Parameters::
+
+    Parameters:
 
       requesthandle             string   required
