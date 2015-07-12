@@ -3,7 +3,7 @@
 This page might not include all available interfaces as it depends on the key.
 See https://lab.xpaw.me/steam_api_documentation.html for a more exhaustive list.
 
-Last updated on: 2015-07-06
+Last updated on: 2015-07-12
 
 ICSGOServers_730
 ----------------
